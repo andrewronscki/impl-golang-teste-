@@ -3,6 +3,7 @@ module github.com/andrewronscki/impl-golang-teste
 go 1.25.1
 
 require (
+	github.com/andrewronscki/lib-golang-teste v0.1.8
 	github.com/gin-gonic/gin v1.10.0
 	github.com/swaggo/files v1.0.1
 	github.com/swaggo/gin-swagger v1.6.0
@@ -10,10 +11,7 @@ require (
 	go.uber.org/dig v1.18.0
 )
 
-require (
-	github.com/andrewronscki/lib-golang-teste v0.1.8 // indirect
-	github.com/go-ozzo/ozzo-validation/v4 v4.3.0 // indirect
-)
+require github.com/go-ozzo/ozzo-validation/v4 v4.3.0 // indirect
 
 require (
 	// indirect
