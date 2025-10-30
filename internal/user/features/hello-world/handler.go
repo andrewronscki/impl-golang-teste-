@@ -3,8 +3,8 @@ package helloworld
 import (
 	"net/http"
 
-	httperror "github.com/andrewronscki/impl-golang-teste/internal/shared/http-error"
-	helloworld "github.com/andrewronscki/lib-golang-teste/pkg/user/features/hello-world"
+	httperror "github.com/andrewronscki/lib-golang-teste/pkg/commons/http-error"
+	helloworld "github.com/andrewronscki/lib-golang-teste/pkg/modules/user/features/hello-world"
 	"github.com/gin-gonic/gin"
 )
 

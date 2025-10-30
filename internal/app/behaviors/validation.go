@@ -4,7 +4,7 @@ import (
 	"context"
 
 	validation "github.com/andrewronscki/impl-golang-teste/internal/shared/validation"
-	"github.com/andrewronscki/lib-golang-teste/pkg/cqrs"
+	"github.com/andrewronscki/lib-golang-teste/pkg/commons/cqrs"
 )
 
 type ValidationBehavior struct{}

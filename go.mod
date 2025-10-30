@@ -3,18 +3,20 @@ module github.com/andrewronscki/impl-golang-teste
 go 1.25.1
 
 require (
-	github.com/andrewronscki/lib-golang-teste v0.1.5
 	github.com/gin-gonic/gin v1.10.0
-	github.com/go-ozzo/ozzo-validation/v4 v4.3.0
 	github.com/swaggo/files v1.0.1
 	github.com/swaggo/gin-swagger v1.6.0
 	github.com/swaggo/swag v1.16.4
-	go.mongodb.org/mongo-driver v1.17.3
 	go.uber.org/dig v1.18.0
 )
 
 require (
-	 // indirect
+	github.com/andrewronscki/lib-golang-teste v0.1.8 // indirect
+	github.com/go-ozzo/ozzo-validation/v4 v4.3.0 // indirect
+)
+
+require (
+	// indirect
 	github.com/bytedance/sonic/loader v0.2.1 // indirect
 	github.com/cloudwego/base64x v0.1.4 // indirect
 	github.com/cloudwego/iasm v0.2.0 // indirect

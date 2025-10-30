@@ -6,9 +6,9 @@ import (
 	"github.com/andrewronscki/impl-golang-teste/internal/app/ioc"
 	"github.com/andrewronscki/impl-golang-teste/internal/app/routes"
 
-	"github.com/andrewronscki/lib-golang-teste/pkg/config"
-	"github.com/andrewronscki/lib-golang-teste/pkg/datadog/logger"
-	"github.com/andrewronscki/lib-golang-teste/pkg/hosting"
+	"github.com/andrewronscki/lib-golang-teste/pkg/commons/config"
+	"github.com/andrewronscki/lib-golang-teste/pkg/commons/hosting"
+	"github.com/andrewronscki/lib-golang-teste/pkg/commons/logger"
 )
 
 // @title Balance API

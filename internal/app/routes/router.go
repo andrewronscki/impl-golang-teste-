@@ -3,7 +3,7 @@ package routes
 import (
 	_ "github.com/andrewronscki/impl-golang-teste/api"
 	userroutes "github.com/andrewronscki/impl-golang-teste/internal/user/routes"
-	"github.com/andrewronscki/lib-golang-teste/pkg/config"
+	"github.com/andrewronscki/lib-golang-teste/pkg/commons/config"
 	"github.com/gin-gonic/gin"
 	swaggerFiles "github.com/swaggo/files"
 	ginSwagger "github.com/swaggo/gin-swagger"
