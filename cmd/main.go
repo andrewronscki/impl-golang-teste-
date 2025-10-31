@@ -30,6 +30,11 @@ const devEnvPath = "../config/dev.env"
 
 func main() {
 	config.LoadEnv("", devEnvPath)
+	config.NewConfig(config.StartConfig{
+		Prefix:     "GOLANG",
+		ConfigPath: devEnvPath,
+		SiteID:     "mlm",
+	})
 
 	logger.ConfigureLogger()
 
